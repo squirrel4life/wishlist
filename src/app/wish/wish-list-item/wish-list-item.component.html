@@ -1,0 +1,11 @@
+<li>
+    <div class="form-check">
+        <label class="form-check-label" (mouseenter)="showRemoveButton()" (mouseleave)="hideRemoveButton()" [ngClass]="godDamnCss">
+            <input type="checkbox" class="checkbox" [(checked)]="wish.isComplete" (click)="toggleFulfilled()">
+            {{wish.wishText}}
+            <label *ngIf="wish.canRemove">
+                <button type="submit" class="btn btn-close btn-list-item" (click)="removeWish()"></button>
+            </label>
+        </label>
+    </div>
+</li>

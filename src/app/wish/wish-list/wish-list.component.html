@@ -1,0 +1,11 @@
+<div *ngIf="wishes.length > 0; then showItems else noItems"></div>
+
+    <ng-template #noItems>
+      wish you were here...
+    </ng-template>
+
+    <ng-template #showItems>
+      <ul class="wish-list">
+        <wish-list-item *ngFor="let wish of wishes" [wish]="wish" />
+      </ul>
+    </ng-template>

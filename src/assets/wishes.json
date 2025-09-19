@@ -1,0 +1,22 @@
+[
+    {
+        "wishText": "learn angular",
+        "isComplete": false
+    },
+    {
+        "wishText": "get laid",
+        "isComplete": true
+    },
+    {
+        "wishText": "have a kebab",
+        "isComplete": true
+    },
+    {
+        "wishText": "find a normal job",
+        "isComplete": false
+    },
+    {
+        "wishText": "hug the cat",
+        "isComplete": true
+    }
+]
