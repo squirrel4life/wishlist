@@ -1,59 +1,100 @@
 # Wishlist
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.7.
+## 🇵🇱 Opis projektu
+**Wishlist** to prosta aplikacja frontendowa napisana w **Angular** i **TypeScript**, która pozwala użytkownikowi tworzyć i zarządzać listą życzeń.
+Projekt powstał w celach edukacyjnych — pokazuje podstawy Angulara, komponentów, wiązania danych, komunikacji między komponentami oraz obsługi formularzy.
 
-## Development server
+## 🇵🇱 Funkcjonalności
+- Dodawanie nowych pozycji do listy życzeń  
+- Edytowanie i usuwanie istniejących pozycji  
+- Zapis danych w **LocalStorage** (dane nie giną po odświeżeniu strony)  
+- Responsywny interfejs z wykorzystaniem **Angular Material**  
+- Walidacja formularzy  
 
-To start a local development server, run:
+## 🇵🇱 Technologie
+- **Angular 16+**
+- **TypeScript**
+- **HTML / SCSS**
+- **Angular Material**
 
-```bash
-ng serve
-```
+## 🇵🇱 Wymagania
+- Node.js (v18 lub wyższy)  
+- Angular CLI (`npm install -g @angular/cli`)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🇵🇱 Uruchomienie
+1. Sklonuj repozytorium:  
+   ```bash
+   git clone https://github.com/squirrel4life/wishlist.git
+   cd wishlist
+   ```
+2. Zainstaluj zależności:  
+   ```bash
+   npm install
+   ```
+3. Uruchom aplikację w trybie developerskim:  
+   ```bash
+   ng serve
+   ```
+4. Otwórz przeglądarkę i wejdź na:  
+   [http://localhost:4200](http://localhost:4200)
 
-## Code scaffolding
+## 🇵🇱 Przykład działania
+1. Użytkownik wpisuje nazwę przedmiotu w formularzu (np. *Nowy laptop*).  
+2. Po kliknięciu przycisku **Dodaj**, pozycja pojawia się na liście.  
+3. Klikając ikonę ❎ można usunąć element.  
+4. Lista zostaje automatycznie zapisana.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+**Zrzut ekranu**  
+<img width="1309" height="359" alt="wishlist demo" src="https://github.com/user-attachments/assets/f6a5ebad-6c3a-428c-adc9-232626ce8019" />
 
-```bash
-ng generate component component-name
-```
+---
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+# Wishlist
 
-```bash
-ng generate --help
-```
+## 🇬🇧 Project description
+**Wishlist** is a simple frontend app written in **Angular** and **TypeScript**, allowing the user to create and manage a personal wishlist.
+It was built for educational purposes to demonstrate Angular fundamentals: components, data binding, component communication, and form handling.
 
-## Building
+## 🇬🇧 Features
+- Add new wishlist items  
+- Edit and delete existing items  
+- Save data to **LocalStorage** (persistent after reload)  
+- Responsive UI using **Angular Material**  
+- Form validation  
 
-To build the project run:
+## 🇬🇧 Tech stack
+- **Angular 16+**
+- **TypeScript**
+- **HTML / SCSS**
+- **Angular Material**
 
-```bash
-ng build
-```
+## 🇬🇧 Requirements
+- Node.js (v18 or higher)  
+- Angular CLI (`npm install -g @angular/cli`)
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 🇬🇧 How to run
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/squirrel4life/wishlist.git
+   cd wishlist
+   ```
+2. Install dependencies:  
+   ```bash
+   npm install
+   ```
+3. Start the dev server:  
+   ```bash
+   ng serve
+   ```
+4. Open your browser at:  
+   [http://localhost:4200](http://localhost:4200)
 
-## Running unit tests
+## 🇬🇧 Example usage
+1. Enter an item name in the input field (e.g. *New laptop*).  
+2. Click **Add** to add it to the list.  
+3. Use ❎ to delete an item.  
+4. The list is automatically saved.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+**Screenshot**  
+<img width="1309" height="359" alt="wishlist demo" src="https://github.com/user-attachments/assets/f6a5ebad-6c3a-428c-adc9-232626ce8019" />
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
